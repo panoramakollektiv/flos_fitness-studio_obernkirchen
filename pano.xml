@@ -1,0 +1,642 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node1" hassounds="1" apprev="20995" appversion="7.1.9">
+  <panorama id="node1">
+    <input width="2752" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="266.4">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="Eingang" author="" latitude="52.271081" source="" tags="panos" customnodeid="" heading="266.4" datetime="31.01.26 18:22" copyright="" comment="" altitude="94.90" nodeid="node1" info="" longitude="9.123492" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-9.46" id="Point01" title="Tresen" pan="-13.03" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node2}" distance3D="365.762" skinid="ht_node" distance="5.28938" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-4.4" id="Point02" title="24/7 Bereich" pan="-173.15" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node23}" distance3D="365.762" skinid="ht_node" distance="10.5099" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot description="" id="Point03" title="Außenbereich" pan="-194.21" url="media/ausenneu.mp4" target="_blank" skinid="ht_video_file" tilt="-0.82"/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node2">
+    <input width="2752" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="276.3">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="Tresen" author="" latitude="52.271108" source="" tags="panos" customnodeid="" heading="276.3" datetime="31.01.26 18:24" copyright="" comment="" altitude="110.40" nodeid="node2" info="" longitude="9.123556" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-6.12" id="Point01" title="Getränke" pan="-3.15" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node3}" distance3D="365.762" skinid="ht_node" distance="39.0079" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-9.96" id="Point02" title="Eingang" pan="-204.46" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="-172.7/0.7/100.0" url="{node1}" distance3D="365.762" skinid="ht_node" distance="5.28938" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot description="Werde Mitglied bei Flo's Fittness-Studio" id="Point03" title="Probetraining/Anmeldung" pan="-297.94" url="https://www.flos-fitnessstudio.de" target="_blank" skinid="ht_url" tilt="-18.52"/>
+      <hotspot description="" id="Point04" title="" pan="-312.78" url="https://www.instagram.com/flosfitnessstudio/?hl=de" target="_blank" skinid="ht_instagram" tilt="-24.11"/>
+      <hotspot tilt="-6.59" id="Point05" title="Multipresse" pan="-85.1" target="85.0/-5.5/100.0" url="{node15}" skinid="ht_node" distance="21.3257" description=""/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node3">
+    <input width="2752" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="273.4">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="Getränke" author="" latitude="52.271097" source="" tags="panos" customnodeid="" heading="273.4" datetime="31.01.26 18:25" copyright="" comment="" altitude="103.40" nodeid="node3" info="" longitude="9.122983" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-11.75" id="Point01" title="Tresen" pan="-207.13" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="158.0/-12.8/100.0" url="{node2}" distance3D="365.762" skinid="ht_node" distance="39.0079" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-7.5" id="Point02" title="Flur" pan="-13.16" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node4}" distance3D="365.762" skinid="ht_node" distance="21.1672" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-4.62" id="Point03" title="Bein-Bereich" pan="-84.32" target="97.4/-18.7/100.0" url="{node17}" skinid="ht_node" distance="39.6239" description=""/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node4">
+    <input width="2752" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="270.6">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="Flur" author="" latitude="52.271075" source="" tags="panos" customnodeid="" heading="270.6" datetime="31.01.26 18:25" copyright="" comment="" altitude="91.00" nodeid="node4" info="" longitude="9.123292" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-9.76" id="Point01" title="Cardio-Bereich" pan="-7.48" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node5}" distance3D="365.762" skinid="ht_node" distance="1.26958" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-9.59" id="Point02" title="Getränke" pan="-208.43" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="106.0/-10.3/100.0" url="{node3}" distance3D="365.762" skinid="ht_node" distance="21.1672" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node5">
+    <input width="2752" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="268.1">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="Cardio-Bereich" author="" latitude="52.271064" source="" tags="panos" customnodeid="" heading="268.1" datetime="31.01.26 18:26" copyright="" comment="" altitude="87.70" nodeid="node5" info="" longitude="9.123297" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-9.97" id="Point01" title="Flur" pan="-174.62" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="-176.7/-2.8/100.0" url="{node4}" distance3D="365.762" skinid="ht_node" distance="1.26958" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-4.15" id="Point02" title="Umkleiden" pan="-358.03" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node7}" distance3D="365.762" skinid="ht_node" distance="17.5302" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-4.41" id="Point03" title="Kursinfo" pan="-73.91" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node8}" distance3D="365.762" skinid="ht_node" distance="22.6656" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node7">
+    <input width="2752" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="265.7">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="Umkleiden" author="" latitude="52.271144" source="" tags="panos" customnodeid="" heading="265.7" datetime="31.01.26 18:28" copyright="" comment="" altitude="98.40" nodeid="node7" info="" longitude="9.123075" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-9.49" id="Point01" title="Cardio-Bereich" pan="-177.41" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="-176.2/-0.4/100.0" url="{node5}" distance3D="365.762" skinid="ht_node" distance="17.5302" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-7.12" id="Point02" title="Zirkel-Bereich" pan="-139.91" target="-27.5/-15.5/100.0" url="{node13}" skinid="ht_node" distance="19.0905" description=""/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node8">
+    <input width="2752" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="311.1">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="Kursinfo" author="" latitude="52.271231" source="" tags="panos" customnodeid="" heading="311.1" datetime="31.01.26 18:29" copyright="" comment="" altitude="88.10" nodeid="node8" info="" longitude="9.123106" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-2.81" id="Point01" title="Umkleiden" pan="-284.79" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node7}" distance3D="365.762" skinid="ht_node" distance="9.90125" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-18.56" id="Point02" title="Kursraum" pan="-337.77" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node11}" distance3D="365.762" skinid="ht_node" distance="24.6997" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-11.05" id="Point03" title="Oberkörper-Bereich" pan="-139.26" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node12}" distance3D="365.762" skinid="ht_node" distance="24.2281" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot description="" id="Point05" title="Kursplan" pan="-0.849996" url="images/cd3bf0ae-d524-4939-bcac-7ddde816f2bb.jpg" target="" skinid="ht_image" tilt="-6.53"/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node11">
+    <input width="2752" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="266.9">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="Kursraum" author="" latitude="52.271444" source="" tags="panos" customnodeid="" heading="266.9" datetime="31.01.26 18:31" copyright="" comment="" altitude="114.60" nodeid="node11" info="" longitude="9.123003" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-5.17" id="Point01" title="Kursinfo" pan="-210.35" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node8}" distance3D="365.762" skinid="ht_node" distance="24.6997" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node12">
+    <input width="2752" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="56.3">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="Oberkörper-Bereich" author="" latitude="52.271444" source="" tags="panos" customnodeid="" heading="56.3" datetime="31.01.26 18:32" copyright="" comment="" altitude="110.10" nodeid="node12" info="" longitude="9.123181" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-6.01" id="Point01" title="Zirkel-Bereich" pan="-269.25" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node13}" distance3D="365.762" skinid="ht_node" distance="15.2033" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-2.06" id="Point02" title="Kursinfo" pan="-201.26" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node8}" distance3D="365.762" skinid="ht_node" distance="24.2281" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-8.25" id="Point03" title="Oberkörper-Bereich" pan="-12.7" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node14}" distance3D="365.762" skinid="ht_node" distance="29.3379" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot description="" id="Point04" title="Cardio/Zirkeltraining" pan="-83.37" url="media/zirkelneu.mp4" target="" skinid="ht_video_file" tilt="-15.31"/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node13">
+    <input width="2752" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="352.8">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="Zirkel-Bereich" author="" latitude="52.271308" source="" tags="panos" customnodeid="" heading="352.8" datetime="31.01.26 18:33" copyright="" comment="" altitude="108.60" nodeid="node13" info="" longitude="9.123158" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-9.92" id="Point01" title="Oberkörper-Bereich" pan="-149.75" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node12}" distance3D="365.762" skinid="ht_node" distance="15.2033" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-3.28" id="Point02" title="Bein-Bereich" pan="-79.94" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node17}" distance3D="365.762" skinid="ht_node" distance="23.8503" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-5.7" id="Point03" title="Kursinfo" pan="-215.08" target="79.4/-12.6/100.0" url="{node8}" skinid="ht_node" distance="9.26429" description=""/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node14">
+    <input width="2752" leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="71.5">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="Oberkörper-Bereich" author="" latitude="52.271222" source="" tags="panos" customnodeid="" heading="71.5" datetime="31.01.26 18:34" copyright="" comment="" altitude="107.10" nodeid="node14" info="" longitude="9.123414" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-3.81" id="Point01" title="Multipresse" pan="-12.54" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="-5.2/-10.7/100.0" url="{node15}" distance3D="365.762" skinid="ht_node" distance="9.37451" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-11.1" id="Point02" title="Oberkörper-Bereich" pan="-149.81" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="179.5/-8.9/100.0" url="{node12}" distance3D="365.762" skinid="ht_node" distance="29.3379" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-7.14" id="Point03" title="Zirkel-Bereich" pan="-225.18" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="49.2/-4.1/100.0" url="{node13}" distance3D="365.762" skinid="ht_node" distance="19.8713" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node15">
+    <input width="2752" leveltileurl="tiles/node15/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="78.5">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="Multipresse" author="" latitude="52.271200" source="" tags="panos" customnodeid="" heading="78.5" datetime="31.01.26 18:35" copyright="" comment="" altitude="97.10" nodeid="node15" info="" longitude="9.123281" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-11.55" id="Point01" title="Oberkörper-Bereich" pan="-179.91" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="-177.3/-8.3/100.0" url="{node14}" distance3D="365.762" skinid="ht_node" distance="9.37451" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-8.08" id="Point02" title="Freier Trainingsbereich" pan="-274.82" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node16}" distance3D="365.762" skinid="ht_node" distance="2.40802" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-3.69" id="Point03" title="Hantelbereich mitte" pan="-1.78" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="91.3/-11.6/100.0" url="{node19}" distance3D="365.762" skinid="ht_node" distance="10.5286" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-4.69" id="Point04" title="Tresen" pan="-102.44" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="58.3/-14.3/100.0" url="{node2}" distance3D="365.762" skinid="ht_node" distance="21.3257" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node16">
+    <input width="2752" leveltileurl="tiles/node16/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="342.3">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="Freier Trainingsbereich" author="" latitude="52.271214" source="" tags="panos" customnodeid="" heading="342.3" datetime="31.01.26 18:36" copyright="" comment="" altitude="86.30" nodeid="node16" info="" longitude="9.123308" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-9.1" id="Point01" title="Multipresse" pan="-185.24" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="-100.4/-11.3/100.0" url="{node15}" distance3D="365.762" skinid="ht_node" distance="2.40802" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-4.73" id="Point02" title="Bein-Bereich" pan="-297.13" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="-177.1/-9.2/100.0" url="{node17}" distance3D="365.762" skinid="ht_node" distance="14.0708" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node17">
+    <input width="2752" leveltileurl="tiles/node17/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="82.4">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="Bein-Bereich" author="" latitude="52.271261" source="" tags="panos" customnodeid="" heading="82.4" datetime="31.01.26 18:38" copyright="" comment="" altitude="62.50" nodeid="node17" info="" longitude="9.123500" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-6.07" id="Point01" title="Freier Trainingsbereich" pan="-12.54" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="-106.4/-9.5/100.0" url="{node16}" distance3D="365.762" skinid="ht_node" distance="14.0708" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-3.96" id="Point02" title="Zirkel-Bereich" pan="-168.17" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="102.0/-2.5/100.0" url="{node13}" distance3D="365.762" skinid="ht_node" distance="23.8503" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-3.21" id="Point03" title="Getränke" pan="-84.84" target="99.3/-9.6/100.0" url="{node3}" skinid="ht_node" distance="39.6239" description=""/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node19">
+    <input width="2752" leveltileurl="tiles/node19/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="179.2">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="Hantelbereich mitte" author="" latitude="52.271161" source="" tags="panos" customnodeid="" heading="179.2" datetime="31.01.26 18:39" copyright="" comment="" altitude="97.70" nodeid="node19" info="" longitude="9.123422" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-3.82" id="Point01" title="Multipresse" pan="-96.98" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="172.7/-11.0/100.0" url="{node15}" distance3D="365.762" skinid="ht_node" distance="10.5286" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-0.64" id="Point02" title="Hantelbereich rechts" pan="-1.9" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node20}" distance3D="365.762" skinid="ht_node" distance="7.78573" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-1.01" id="Point03" title="Hantelbereich links" pan="-180.11" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node21}" distance3D="365.762" skinid="ht_node" distance="18.9533" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node20">
+    <input width="2752" leveltileurl="tiles/node20/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="185.9">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="Hantelbereich rechts" author="" latitude="52.271144" source="" tags="panos" customnodeid="" heading="185.9" datetime="31.01.26 18:40" copyright="" comment="" altitude="103.90" nodeid="node20" info="" longitude="9.123311" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-5.67" id="Point01" title="Hantelbereich mitte" pan="-189.42" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="163.9/-11.8/100.0" url="{node19}" distance3D="365.762" skinid="ht_node" distance="7.78573" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node21">
+    <input width="2752" leveltileurl="tiles/node21/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="3.8">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="Hantelbereich links" author="" latitude="52.271308" source="" tags="panos" customnodeid="" heading="3.8" datetime="31.01.26 18:41" copyright="" comment="" altitude="99.50" nodeid="node21" info="" longitude="9.123281" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-6.34" id="Point01" title="Hantelbereich mitte" pan="-169.99" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node19}" distance3D="365.762" skinid="ht_node" distance="18.9533" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node23">
+    <input width="2752" leveltileurl="tiles/node23/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="62.5">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="24/7 Bereich" author="" latitude="52.271006" source="" tags="panos" customnodeid="" heading="62.5" datetime="31.01.26 19:02" copyright="" comment="" altitude="121.50" nodeid="node23" info="" longitude="9.123586" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-5.03" id="Point01" title="Eingang" pan="-170.56" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node1}" distance3D="365.762" skinid="ht_node" distance="10.5099" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-7.3" id="Point02" title="24/7 Hantelbereich" pan="-264.45" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="5.5/-12.2/100.0" url="{node24}" distance3D="365.762" skinid="ht_node" distance="12.3494" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node24">
+    <input width="2752" leveltileurl="tiles/node24/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="25">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="24/7 Hantelbereich" author="" latitude="52.271117" source="" tags="panos" customnodeid="" heading="25" datetime="31.01.26 19:03" copyright="" comment="" altitude="116.40" nodeid="node24" info="" longitude="9.123592" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-2.82" id="Point01" title="24/7 Cardiobereich" pan="-316.24" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="144.9/-21.3/100.0" url="{node25}" distance3D="365.762" skinid="ht_node" distance="10.239" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot tilt="-7.09" id="Point02" title="24/7 Bereich" pan="-164.56" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="-170.3/-8.5/100.0" url="{node23}" distance3D="365.762" skinid="ht_node" distance="12.3494" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+      <hotspot description="" id="Point03" title="Hanteln 24/7-Bereich" pan="-240.12" url="media/hantel 247.mp4" target="_blank" skinid="ht_video_file" tilt="-15.58"/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node25">
+    <input width="2752" leveltileurl="tiles/node25/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" overlap="1" leveltilesize="510" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level preload="0" width="2752" height="2752" predecode="0"/>
+      <level preload="0" width="1376" height="1376" predecode="0"/>
+      <level preload="0" width="688" height="688" predecode="0"/>
+      <level preload="1" width="344" height="344" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="113.9">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max fov="140" fovfisheye="360" pan="360" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata title="24/7 Cardiobereich" author="" latitude="52.271208" source="" tags="panos" customnodeid="" heading="113.9" datetime="31.01.26 19:04" copyright="" comment="" altitude="109.40" nodeid="node25" info="" longitude="9.123569" description=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label borderalpha="1" width="180" background="1" backgroundalpha="1" height="20" enabled="1" borderradius="1" wordwrap="1" border="1" textalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" bordercolor="0x0000ff"/>
+      <hotspot tilt="-6.96" id="Point01" title="24/7 Hantelbereich" pan="-46.97" use3D="0" fov="10" customimagewidth="64" customimageheight="43" target="-151.1/-9.4/100.0" url="{node24}" distance3D="365.762" skinid="ht_node" distance="10.239" customimage="media/e56d5e6b-db5a-4539-b4d7-969844b46ad0-removebg-preview.png" description=""/>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" nodechangekeep="1" startmutedmobile="0" ambientlevel="0.000" level="1.000" pansize="10.000" field="90.000" loop="1" mode="0" tiltsize="10.000" tilt="-1.000">
+        <source url="media/tatamusic-no-copyright-music-corporate-background-377662.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomin="7" enabled="1" delay="none" zoomout="0" zoomafterinfov="140" blendcolor="0x000000" zoomfov="40" type="mesh" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" softedge="0" zoomspeed="2"/>
+    <animation useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" speedwheel="1" invertcontrol="1" contextfullscreen="1" contextprojections="0" sensitivity="8" contextvr="1" rubberband="0" lockedkeyboardzoom="0" simulatemass="1" invertwheel="0" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <masternode>
+    <userdata title="Flo's Fittness-Studio" author="Panorama Kollektiv" copyright="" comment="" tags="" description=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
